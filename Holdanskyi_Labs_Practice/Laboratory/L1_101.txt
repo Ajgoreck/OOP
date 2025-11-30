@@ -1,0 +1,7 @@
+Terra
+5
+Kaunas; BBC; 1,5
+Vilnius; RETT; 1
+Vilnius; DeC; 1,49
+Palanga; RETT; 1,7
+Klaipeda; Dec; 1

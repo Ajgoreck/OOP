@@ -1,0 +1,7 @@
+﻿Math;Martynas Meil;20;Ihor Holdanskyi;IFDU-3
+Python;Andrej Bogoslav;16;Danya Bulhakov;IFDA-4
+Math;Martynas Meil;21;Dima Bel;AK-2
+C#;Max Kar;30;Bohdan Bon;IMKU-3
+Informatics;Greta Tumb;25;Ihor Holdanskyi;IFDU-3
+Python;Andrej Bogoslav;13;Sonya Bulka;IEGW-6
+Physics;Martynas Meil;14;Nuil Theu;RTH-5

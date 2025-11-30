@@ -1,0 +1,9 @@
+#Start recording tcl command: 2/26/2024 12:31:40
+#Project Location: C:/Users/ihohol/OneDrive - Kaunas University of Technology/Digital logic; Project name: LAB01_Holdanskyi
+C:/LAboratoru
+LAB01_Holdanskyi
+#Start recording tcl command: 2/26/2024 12:34:16
+#Project Location: C:/LAboratoru; Project name: LAB01_Holdanskyi
+prj_project open "C:/Users/ihohol/OneDrive - Kaunas University of Technology/Digital logic/LAB01_Holdanskyi.ldf"
+prj_project saveas -name "LAB01_Holdanskyi" -dir "C:/LAboratoru"
+#Stop recording: 2/26/2024 12:34:17

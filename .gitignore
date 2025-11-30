@@ -1,0 +1,28 @@
+# Build results
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+*.exe
+*.dll
+*.pdb
+*.cache
+
+# Visual Studio & Rider
+.vs/
+.idea/
+*.user
+*.suo
+
+# NuGet
+*.nupkg
+packages/
+
+# Temporary files
+*.log
+*.tmp
+
+# System files
+Thumbs.db

@@ -1,0 +1,10 @@
+﻿Kaunas; Lithuania; 270; 157; 1400-01-20; 
+Vilnius; Lithuania; 550; 401; 1400-01-19; 
+Klaipeda; Lithuania; 200; 98; 1600-02-03; 
+Alytus; Lithuania; 50; 40; 1700-06-15; 
+Raseiniai; Lithuania; 25; 3; 1700-08-14; 
+Utena; Lithuania; 25; 15; 1700-09-12; 
+Riga; Latvia; 632; 304; 1600-02-03; 
+Ventspils; Latvia; 34; 55; 1700-06-15; 
+Jurmala; Latvia; 49; 100; 1700-08-14; 
+Liepaja; Latvia; 69; 60; 1700-09-12; 

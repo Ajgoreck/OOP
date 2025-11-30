@@ -1,0 +1,10 @@
+﻿BAuthorName BAuthorSurname;  Book1; Male;   PHouse1;  5,55; 
+FAuthorName FAuthorSurname;  Book2; Female; PHouse1; 12,99; 
+CAuthorName CAuthorSurname;  Book3; Male;   PHouse2;  4,33; 
+HAuthorName HAuthorSurname;  Book4; Male;   PHouse3;  2,11; 
+MAuthorName MAuthorSurname;  Book5; Male;   PHouse3;  6,14; 
+KAuthorName KAuthorSurname;  Book6; Female; PHouse2;  1,11; 
+NAuthorName NAuthorSurname;  Book7; Male;   PHouse2;  9,99; 
+BAuthorName BAuthorSurname;  Book9; Male;   PHouse1;  5,55; 
+KAuthorName KAuthorSurname;  Book8; Female; PHouse1; 12,99;
+VAuthorName VAuthorSurname; Book10; Female; PHouse1;  4,55;

@@ -1,0 +1,8 @@
+﻿Python;Andrej Bogoslav;16;Ihor Holdanskyi;PRG-3
+Math;Stefan Kart;18;Andrew Tup;IFDU-3
+Math;Stefan Kart;21;Danya Bulhakov;IEGW-6
+C#;Max Kar;26;Dima Hut;TNW-1
+Informatics;Greta Tumb;29;Ihor Holdanskyi;IFDU-3
+Python;Andrej Bogoslav;30;Angela Solnce;IEGW-6
+Physics;Stefan Kart;4;Hyte Keil;NYW-2
+Python;Andrej Bogoslav; 10; Tom Rotur; TER-4

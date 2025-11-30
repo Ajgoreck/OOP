@@ -1,0 +1,7 @@
+﻿Shahtar
+Sikan, Danilo, 7, forward, 25
+Matvienko, Mykola, 2, defender, 4
+Stepanenko, Taras, 30, midfielder, 9
+Patrick, Aaraes, 10, defender, 18
+Rakitskyi, Yaroslav, 5, defender, 5
+Patrick, Alan, 17, midfielder, 19 

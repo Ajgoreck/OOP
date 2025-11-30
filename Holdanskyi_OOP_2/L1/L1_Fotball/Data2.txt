@@ -1,0 +1,8 @@
+﻿Arsenal
+Zinchenko, Aleksandr, 35, defender, 3
+Odegar, Martin, 19, midfielder, 15
+Bokayo, Saka, 10, forward, 23
+Bruno, Jorginio, 20, midfielder, 9
+Patrick, Alan, 56, midfielder, 17
+Saliba, Wiliam, 2, defender, 1
+Havertz, Kai, 29, forward, 19

@@ -1,0 +1,6 @@
+﻿Manchester City
+Halland, Erling, 13, forward, 34
+Silva, David, 10, midfielder, 16
+DeBrune, Kevin, 17, midfielder, 11
+Dias, Ruben, 2, defender, 4
+Foden, Fill, 7, forward, 27

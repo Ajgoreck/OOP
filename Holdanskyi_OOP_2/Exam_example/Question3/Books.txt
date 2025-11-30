@@ -1,0 +1,9 @@
+﻿Title1 T; 1999; 202
+Title5; 2005; 175
+Title3 HG; 1969; 1003
+Title8; 1974; 843
+Title2 RE; 1964; 568
+Title9; 2006; 346
+Title7; 1999; 864
+Title4; 2002; 843
+Title6; 1974; 735

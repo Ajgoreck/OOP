@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34031.279
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P3N1 IW", "P3 IW\P3N1 IW.csproj", "{CD1CAA15-042F-48D7-B3DA-60D962DCF0DA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P3N2 IW", "P3N2 IW\P3N2 IW.csproj", "{D86FFA27-42FE-493B-860D-22285FB19F3A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CD1CAA15-042F-48D7-B3DA-60D962DCF0DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD1CAA15-042F-48D7-B3DA-60D962DCF0DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD1CAA15-042F-48D7-B3DA-60D962DCF0DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD1CAA15-042F-48D7-B3DA-60D962DCF0DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D86FFA27-42FE-493B-860D-22285FB19F3A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D86FFA27-42FE-493B-860D-22285FB19F3A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D86FFA27-42FE-493B-860D-22285FB19F3A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D86FFA27-42FE-493B-860D-22285FB19F3A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {691FE37B-546E-4A70-957C-06E355BE2A8E}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,19 @@
+﻿Animal Database 1
+D;124;Charlie;Labrador;2014-02-28;Male;2020-02-28;False
+C;223;Bella;Bengal;2018-02-03;Female;2023-12-28
+D;125;Ruby;Colie;2008-07-17;Female;2019-01-15;True
+C;224;Lucy;Thai;2007-08-10;Male;2023-08-08
+D;320;Buddy;Poodle;2010-01-07;Male;2023-09-19;False
+D;330;Lai;Bulldog;2011-01-07;Male;2023-09-19;True
+C;225;Kitty;British;2020-07-03;Female;2016-01-12
+C;225;Kitty;British;2020-07-03;Female;2016-01-12
+D;415;Daisy;Poodle;2014-07-07;Female;2023-09-19;True
+D;123;Wolfie;Terrier;2014-01-01;Male;2012-01-11;True
+D;123;Wolfie;Terrier;2014-01-01;Male;2012-01-11;True
+D;123;Wolfie;Terrier;2014-01-01;Male;2012-01-11;True
+D;955;Charlie;Poodle;2016-07-07;Male;2023-11-20;False
+D;955;Charlie;Poodle;2016-07-07;Male;2023-11-20;False
+D;955;Charlie;Poodle;2016-07-07;Male;2023-11-20;False
+C;665;Sam;British;2020-07-03;Male;2041-01-11
+C;665;Sam;British;2020-07-03;Male;2021-01-11
+C;295;Muse;Bengal;2011-02-03;Female;2023-01-22

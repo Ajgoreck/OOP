@@ -1,0 +1,9 @@
+﻿Faculty of informatics 
+SName1; SSurname1; AG1; 3; 8 8 9
+SName2; SSurname2; BG2; 2; 8 9 
+SName3; SSurname3; AG1; 4; 8 10 10 6 
+SName4; SSurname4; BG2; 3; 5 6 7
+SName5; SSurname5; CG3; 6; 5 5 8 7 7 10
+SName6; SSurname6; DG4; 3; 10 8 5 
+SName7; SSurname7; BG2; 2; 7 7
+SName8; SSurname8; AG1; 4; 5 5 6 7 
